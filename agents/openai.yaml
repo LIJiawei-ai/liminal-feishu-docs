@@ -1,0 +1,4 @@
+interface:
+  display_name: "liminal-feishu-docs"
+  short_description: "筛选本地周报与实验计划，询问目标位置后将图文和表格写入飞书云文档"
+  default_prompt: "使用 $liminal-feishu-docs 扫描研究文档，列出周报和实验计划，问我选哪份、写到飞书哪里，再把原文、图片和表格按顺序写入。"
